@@ -1,0 +1,15 @@
+TESTER : copier le dossier "site-maquette" dans C:\wamp64\www\ puis ouvrir http://localhost/site-maquette/
+
+REMPLACER LES PHOTOS : images/villa/image-villa-1.jpg (garder exactement le meme nom, en .jpg)
+
+AJOUTER UN PROJET
+1. Creer le dossier images/mosquee
+2. Mettre image-mosquee-1.jpg, image-mosquee-2.jpg ...
+3. Dans projets.js ajouter la ligne :   Maquette mosquée | mosquee | 2
+Nom du dossier : minuscules, sans espace ni accent.
+
+AVANT LA MISE EN LIGNE
+- Mettre votre numero dans projets.js
+- Remplacer www.votre-domaine.ma dans index.html, robots.txt et sitemap.xml
+- Remplacer le nom "Maquette Maroc" par le votre
+- Verifier que les textes (services, livraison) correspondent a votre activite
